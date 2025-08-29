@@ -1,0 +1,27 @@
+.boxes{
+  display: flex;
+  gap: 10px;
+  padding: 10px;
+  justify-content: center;
+  background: lightgreen;
+}
+.box{
+  width: 120px;
+  height: 120px;
+  display: grid;
+  place-items: center;
+  color: black;
+  font-size: 1.5em;
+  border: 1px solid gray;
+}
+.box.a{
+  background: blue
+}
+.box.b{
+  padding: 20px;
+  background: yellow
+}
+.box.c{
+  padding: 13px;
+  background: red
+}
